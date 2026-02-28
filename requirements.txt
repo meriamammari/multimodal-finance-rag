@@ -1,0 +1,7 @@
+python-dotenv
+pandas
+tqdm
+chromadb
+groq
+scikit-learn
+streamlit
