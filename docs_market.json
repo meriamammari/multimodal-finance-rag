@@ -1,0 +1,277 @@
+[
+  {
+    "id": "AAPL_market",
+    "text": "AAPL: Price trend summary: start=175.53, end=142.48, change=-18.83%. min=130.06, max=178.96, volatility(std)=11.91. Volume: avg=88927821, start=74805200, end=128138200, change=71.30%.",
+    "meta": {
+      "stock": "AAPL",
+      "start_date": "2022-01-12 00:00:00",
+      "end_date": "2022-09-29 00:00:00",
+      "source": "stock_yfinance_data.csv",
+      "chart_path": "charts/AAPL.png"
+    }
+  },
+  {
+    "id": "AMD_market",
+    "text": "AMD: Price trend summary: start=137.47, end=64.14, change=-53.34%. min=64.14, max=137.47, volatility(std)=15.98. Volume: avg=97671979, start=69669600, end=102552400, change=47.20%.",
+    "meta": {
+      "stock": "AMD",
+      "start_date": "2022-01-12 00:00:00",
+      "end_date": "2022-09-29 00:00:00",
+      "source": "stock_yfinance_data.csv",
+      "chart_path": "charts/AMD.png"
+    }
+  },
+  {
+    "id": "AMZN_market",
+    "text": "AMZN: Price trend summary: start=165.21, end=114.80, change=-30.51%. min=102.31, max=169.32, volatility(std)=18.90. Volume: avg=75252348, start=50030000, end=58969700, change=17.87%.",
+    "meta": {
+      "stock": "AMZN",
+      "start_date": "2022-01-12 00:00:00",
+      "end_date": "2022-09-29 00:00:00",
+      "source": "stock_yfinance_data.csv",
+      "chart_path": "charts/AMZN.png"
+    }
+  },
+  {
+    "id": "BA_market",
+    "text": "BA: Price trend summary: start=217.45, end=125.33, change=-42.36%. min=115.86, max=225.96, volatility(std)=28.14. Volume: avg=9373034, start=9134500, end=8905400, change=-2.51%.",
+    "meta": {
+      "stock": "BA",
+      "start_date": "2022-01-12 00:00:00",
+      "end_date": "2022-09-29 00:00:00",
+      "source": "stock_yfinance_data.csv",
+      "chart_path": "charts/BA.png"
+    }
+  },
+  {
+    "id": "BX_market",
+    "text": "BX: Price trend summary: start=122.34, end=84.46, change=-30.96%. min=81.95, max=137.98, volatility(std)=13.12. Volume: avg=4626045, start=4740300, end=4411800, change=-6.93%.",
+    "meta": {
+      "stock": "BX",
+      "start_date": "2022-01-12 00:00:00",
+      "end_date": "2022-09-29 00:00:00",
+      "source": "stock_yfinance_data.csv",
+      "chart_path": "charts/BX.png"
+    }
+  },
+  {
+    "id": "COST_market",
+    "text": "COST: Price trend summary: start=525.80, end=478.98, change=-8.90%. min=416.43, max=608.05, volatility(std)=38.69. Volume: avg=2561623, start=1729500, end=1963900, change=13.55%.",
+    "meta": {
+      "stock": "COST",
+      "start_date": "2022-01-12 00:00:00",
+      "end_date": "2022-09-29 00:00:00",
+      "source": "stock_yfinance_data.csv",
+      "chart_path": "charts/COST.png"
+    }
+  },
+  {
+    "id": "CRM_market",
+    "text": "CRM: Price trend summary: start=237.83, end=146.81, change=-38.27%. min=146.32, max=237.83, volatility(std)=22.83. Volume: avg=7241954, start=6718900, end=8602500, change=28.03%.",
+    "meta": {
+      "stock": "CRM",
+      "start_date": "2022-01-12 00:00:00",
+      "end_date": "2022-09-29 00:00:00",
+      "source": "stock_yfinance_data.csv",
+      "chart_path": "charts/CRM.png"
+    }
+  },
+  {
+    "id": "DIS_market",
+    "text": "DIS: Price trend summary: start=157.80, end=97.45, change=-38.24%. min=91.84, max=157.80, volatility(std)=18.64. Volume: avg=12210106, start=6995600, end=9435100, change=34.87%.",
+    "meta": {
+      "stock": "DIS",
+      "start_date": "2022-01-12 00:00:00",
+      "end_date": "2022-09-29 00:00:00",
+      "source": "stock_yfinance_data.csv",
+      "chart_path": "charts/DIS.png"
+    }
+  },
+  {
+    "id": "ENPH_market",
+    "text": "ENPH: Price trend summary: start=149.28, end=277.84, change=86.12%. min=119.97, max=320.62, volatility(std)=57.20. Volume: avg=3213879, start=2430500, end=3572800, change=47.00%.",
+    "meta": {
+      "stock": "ENPH",
+      "start_date": "2022-01-12 00:00:00",
+      "end_date": "2022-09-29 00:00:00",
+      "source": "stock_yfinance_data.csv",
+      "chart_path": "charts/ENPH.png"
+    }
+  },
+  {
+    "id": "F_market",
+    "text": "F: Price trend summary: start=24.47, end=11.47, change=-53.13%. min=11.06, max=25.19, volatility(std)=2.81. Volume: avg=74411394, start=104050000, end=84534900, change=-18.76%.",
+    "meta": {
+      "stock": "F",
+      "start_date": "2022-01-12 00:00:00",
+      "end_date": "2022-09-29 00:00:00",
+      "source": "stock_yfinance_data.csv",
+      "chart_path": "charts/F.png"
+    }
+  },
+  {
+    "id": "GOOG_market",
+    "text": "GOOG: Price trend summary: start=141.65, end=98.09, change=-30.75%. min=98.09, max=148.04, volatility(std)=12.18. Volume: avg=29265230, start=23642000, end=21921500, change=-7.28%.",
+    "meta": {
+      "stock": "GOOG",
+      "start_date": "2022-01-12 00:00:00",
+      "end_date": "2022-09-29 00:00:00",
+      "source": "stock_yfinance_data.csv",
+      "chart_path": "charts/GOOG.png"
+    }
+  },
+  {
+    "id": "INTC_market",
+    "text": "INTC: Price trend summary: start=55.74, end=26.38, change=-52.67%. min=26.38, max=55.74, volatility(std)=7.00. Volume: avg=38535660, start=29136800, end=41831300, change=43.57%.",
+    "meta": {
+      "stock": "INTC",
+      "start_date": "2022-01-12 00:00:00",
+      "end_date": "2022-09-29 00:00:00",
+      "source": "stock_yfinance_data.csv",
+      "chart_path": "charts/INTC.png"
+    }
+  },
+  {
+    "id": "KO_market",
+    "text": "KO: Price trend summary: start=60.54, end=56.57, change=-6.56%. min=56.38, max=66.21, volatility(std)=2.02. Volume: avg=16802696, start=15753800, end=14570700, change=-7.51%.",
+    "meta": {
+      "stock": "KO",
+      "start_date": "2022-01-12 00:00:00",
+      "end_date": "2022-09-29 00:00:00",
+      "source": "stock_yfinance_data.csv",
+      "chart_path": "charts/KO.png"
+    }
+  },
+  {
+    "id": "META_market",
+    "text": "META: Price trend summary: start=333.26, end=136.41, change=-59.07%. min=134.40, max=333.26, volatility(std)=43.07. Volume: avg=32959056, start=14104900, end=38985400, change=176.40%.",
+    "meta": {
+      "stock": "META",
+      "start_date": "2022-01-12 00:00:00",
+      "end_date": "2022-09-29 00:00:00",
+      "source": "stock_yfinance_data.csv",
+      "chart_path": "charts/META.png"
+    }
+  },
+  {
+    "id": "MSFT_market",
+    "text": "MSFT: Price trend summary: start=318.27, end=237.50, change=-25.38%. min=236.41, max=318.27, volatility(std)=20.51. Volume: avg=31526883, start=34372200, end=27484200, change=-20.04%.",
+    "meta": {
+      "stock": "MSFT",
+      "start_date": "2022-01-12 00:00:00",
+      "end_date": "2022-09-29 00:00:00",
+      "source": "stock_yfinance_data.csv",
+      "chart_path": "charts/MSFT.png"
+    }
+  },
+  {
+    "id": "NFLX_market",
+    "text": "NFLX: Price trend summary: start=537.22, end=239.71, change=-55.38%. min=166.37, max=537.22, volatility(std)=95.36. Volume: avg=10976693, start=3787400, end=18994900, change=401.53%.",
+    "meta": {
+      "stock": "NFLX",
+      "start_date": "2022-01-12 00:00:00",
+      "end_date": "2022-09-29 00:00:00",
+      "source": "stock_yfinance_data.csv",
+      "chart_path": "charts/NFLX.png"
+    }
+  },
+  {
+    "id": "NIO_market",
+    "text": "NIO: Price trend summary: start=31.68, end=15.58, change=-50.82%. min=12.71, max=31.68, volatility(std)=3.31. Volume: avg=60908876, start=54271700, end=51517700, change=-5.07%.",
+    "meta": {
+      "stock": "NIO",
+      "start_date": "2022-01-12 00:00:00",
+      "end_date": "2022-09-29 00:00:00",
+      "source": "stock_yfinance_data.csv",
+      "chart_path": "charts/NIO.png"
+    }
+  },
+  {
+    "id": "NOC_market",
+    "text": "NOC: Price trend summary: start=395.53, end=470.48, change=18.95%. min=369.75, max=496.46, volatility(std)=32.43. Volume: avg=886909, start=714800, end=910900, change=27.43%.",
+    "meta": {
+      "stock": "NOC",
+      "start_date": "2022-01-12 00:00:00",
+      "end_date": "2022-09-29 00:00:00",
+      "source": "stock_yfinance_data.csv",
+      "chart_path": "charts/NOC.png"
+    }
+  },
+  {
+    "id": "PG_market",
+    "text": "PG: Price trend summary: start=159.01, end=128.70, change=-19.06%. min=128.70, max=164.14, volatility(std)=8.44. Volume: avg=7537452, start=7127500, end=7128500, change=0.01%.",
+    "meta": {
+      "stock": "PG",
+      "start_date": "2022-01-12 00:00:00",
+      "end_date": "2022-09-29 00:00:00",
+      "source": "stock_yfinance_data.csv",
+      "chart_path": "charts/PG.png"
+    }
+  },
+  {
+    "id": "PYPL_market",
+    "text": "PYPL: Price trend summary: start=187.20, end=88.70, change=-52.62%. min=69.55, max=187.20, volatility(std)=25.13. Volume: avg=17922308, start=13588800, end=10772500, change=-20.73%.",
+    "meta": {
+      "stock": "PYPL",
+      "start_date": "2022-01-12 00:00:00",
+      "end_date": "2022-09-29 00:00:00",
+      "source": "stock_yfinance_data.csv",
+      "chart_path": "charts/PYPL.png"
+    }
+  },
+  {
+    "id": "TSLA_market",
+    "text": "TSLA: Price trend summary: start=368.74, end=268.21, change=-27.26%. min=209.39, max=381.82, volatility(std)=37.99. Volume: avg=80954599, start=83739000, end=77620600, change=-7.31%.",
+    "meta": {
+      "stock": "TSLA",
+      "start_date": "2022-01-12 00:00:00",
+      "end_date": "2022-09-29 00:00:00",
+      "source": "stock_yfinance_data.csv",
+      "chart_path": "charts/TSLA.png"
+    }
+  },
+  {
+    "id": "TSM_market",
+    "text": "TSM: Price trend summary: start=132.23, end=69.28, change=-47.61%. min=69.28, max=140.66, volatility(std)=15.34. Volume: avg=11925512, start=16389200, end=16120300, change=-1.64%.",
+    "meta": {
+      "stock": "TSM",
+      "start_date": "2022-01-12 00:00:00",
+      "end_date": "2022-09-29 00:00:00",
+      "source": "stock_yfinance_data.csv",
+      "chart_path": "charts/TSM.png"
+    }
+  },
+  {
+    "id": "VZ_market",
+    "text": "VZ: Price trend summary: start=53.45, end=38.64, change=-27.71%. min=38.64, max=55.11, volatility(std)=4.34. Volume: avg=22639506, start=12778300, end=17806900, change=39.35%.",
+    "meta": {
+      "stock": "VZ",
+      "start_date": "2022-01-12 00:00:00",
+      "end_date": "2022-09-29 00:00:00",
+      "source": "stock_yfinance_data.csv",
+      "chart_path": "charts/VZ.png"
+    }
+  },
+  {
+    "id": "XPEV_market",
+    "text": "XPEV: Price trend summary: start=48.38, end=12.11, change=-74.97%. min=12.11, max=49.69, volatility(std)=7.49. Volume: avg=12734573, start=11799000, end=33044800, change=180.06%.",
+    "meta": {
+      "stock": "XPEV",
+      "start_date": "2022-01-12 00:00:00",
+      "end_date": "2022-09-29 00:00:00",
+      "source": "stock_yfinance_data.csv",
+      "chart_path": "charts/XPEV.png"
+    }
+  },
+  {
+    "id": "ZS_market",
+    "text": "ZS: Price trend summary: start=273.98, end=165.89, change=-39.45%. min=127.81, max=285.82, volatility(std)=42.73. Volume: avg=2540219, start=1881000, end=1422800, change=-24.36%.",
+    "meta": {
+      "stock": "ZS",
+      "start_date": "2022-01-12 00:00:00",
+      "end_date": "2022-09-29 00:00:00",
+      "source": "stock_yfinance_data.csv",
+      "chart_path": "charts/ZS.png"
+    }
+  }
+]

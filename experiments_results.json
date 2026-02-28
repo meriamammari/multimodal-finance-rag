@@ -1,0 +1,149 @@
+[
+  {
+    "config": {
+      "name": "factual_low_temp",
+      "top_k": 3,
+      "temperature": 0.1,
+      "top_p": 0.7,
+      "max_tokens": 250
+    },
+    "question": "Summarize the main themes and concerns in the tweets. Give bullet points and mention whether sentiment is positive or negative.",
+    "stock_filter": null,
+    "used_sources": [
+      {
+        "stock": "TSLA",
+        "start_date": "2022-06-09 23:02:13+00:00",
+        "end_date": "2022-06-10 00:35:56+00:00",
+        "tweets_count": 10,
+        "score": 0.07382694355123681
+      },
+      {
+        "stock": "TSLA",
+        "start_date": "2022-07-20 21:03:22+00:00",
+        "end_date": "2022-07-20 21:16:26+00:00",
+        "tweets_count": 10,
+        "score": 0.06378467944221243
+      },
+      {
+        "stock": "TSLA",
+        "start_date": "2022-07-20 20:41:26+00:00",
+        "end_date": "2022-07-20 20:54:01+00:00",
+        "tweets_count": 10,
+        "score": 0.05911386169478647
+      }
+    ],
+    "answer": "**Main themes and concerns in the tweets:**\n\n* **Journalism and PR:** \n  - Journalists don't look at ad spending to determine positive or negative slant (Source 1)\n  - Good PR is more proactive than reactive (Source 1)\n  - Tesla should want their view included in negative articles (Source 1)\n  - A PR team should be proactive in setting the agenda (Source 1)\n  - A journalist can write a positive story about Tesla if they are approached proactively (Source 1)\n  - A journalist can be convinced to write a positive story about Tesla if it's value-added (Source 1)\n\n* **Tesla's financials:**\n  - Tesla's implied interest on cash is barely 1 bps (Source 2)\n  - Tesla's cash flow is affected by low production and lockdowns in China (Source 2)\n  - Tesla's cash will increase in Q3 due to ramping up factories (Source 2)\n  - Tesla sold 75% of its Bitcoin holdings to be cash flow positive (Source 2)\n  - Tesla's free cash flow would have been higher if the Bitcoin sale was factored in (Source 2)\n  - Tesla"
+  },
+  {
+    "config": {
+      "name": "balanced",
+      "top_k": 5,
+      "temperature": 0.3,
+      "top_p": 0.9,
+      "max_tokens": 400
+    },
+    "question": "Summarize the main themes and concerns in the tweets. Give bullet points and mention whether sentiment is positive or negative.",
+    "stock_filter": null,
+    "used_sources": [
+      {
+        "stock": "TSLA",
+        "start_date": "2022-06-09 23:02:13+00:00",
+        "end_date": "2022-06-10 00:35:56+00:00",
+        "tweets_count": 10,
+        "score": 0.07382694355123681
+      },
+      {
+        "stock": "TSLA",
+        "start_date": "2022-07-20 21:03:22+00:00",
+        "end_date": "2022-07-20 21:16:26+00:00",
+        "tweets_count": 10,
+        "score": 0.06378467944221243
+      },
+      {
+        "stock": "TSLA",
+        "start_date": "2022-07-20 20:41:26+00:00",
+        "end_date": "2022-07-20 20:54:01+00:00",
+        "tweets_count": 10,
+        "score": 0.05911386169478647
+      },
+      {
+        "stock": "TSLA",
+        "start_date": "2021-11-19 22:48:06+00:00",
+        "end_date": "2021-11-20 00:46:52+00:00",
+        "tweets_count": 10,
+        "score": 0.057723288463838666
+      },
+      {
+        "stock": "TSLA",
+        "start_date": "2021-12-04 19:25:01+00:00",
+        "end_date": "2021-12-04 21:45:12+00:00",
+        "tweets_count": 10,
+        "score": 0.055772135579417084
+      }
+    ],
+    "answer": "Main themes and concerns in the tweets:\n\n* **Tesla's PR and media relations**: \n  - The importance of proactive PR efforts (Source 1)\n  - Journalists' motivations and how Tesla can influence the narrative (Source 1)\n  - The need for Tesla to set the agenda and convince the media of its value-added story (Source 1)\n  - A user's experience of getting positive press coverage without being a PR professional (Source 1)\n  - A user's suggestion that Tesla should put in more effort to get positive press coverage (Source 1)\n\n* **Tesla's financial performance**:\n  - The company's ability to generate interest income on its cash holdings (Source 2)\n  - The impact of the Bitcoin sale on Tesla's cash flow (Source 2)\n  - The company's revenue growth story despite production limitations and shutdowns (Source 2)\n  - A clarification on the Bitcoin sale and its implications for Tesla's cash flow (Source 3)\n  - A discussion on the implications of the Bitcoin sale for Tesla's investors (Source 3)\n\n* **Tesla's stock performance and market sentiment**:\n  - A user's suggestion that Tesla's stock price is too high (Source 4)\n  - A user's experience of buying and selling Tesla stock (Source 4)\n  - A discussion on the impact of Elon Musk's tweets on the stock market (Source 5)\n  - A user's suggestion that Tesla's stock price is undervalued (Source 5)\n  - A discussion on the company's valuation and market sentiment (Source 5)\n\n* **Tesla's competition and market trends**:\n  - A discussion on the company's competition in the electric vehicle market (Source 4)\n  - A user's suggestion that General Motors is not a serious competitor to Tesla (Source 4)\n  - A discussion on the implications of Tesla's market performance for its competitors (Source 5)\n\nSentiment analysis"
+  },
+  {
+    "config": {
+      "name": "creative",
+      "top_k": 7,
+      "temperature": 0.9,
+      "top_p": 0.95,
+      "max_tokens": 500
+    },
+    "question": "Summarize the main themes and concerns in the tweets. Give bullet points and mention whether sentiment is positive or negative.",
+    "stock_filter": null,
+    "used_sources": [
+      {
+        "stock": "TSLA",
+        "start_date": "2022-06-09 23:02:13+00:00",
+        "end_date": "2022-06-10 00:35:56+00:00",
+        "tweets_count": 10,
+        "score": 0.07382694355123681
+      },
+      {
+        "stock": "TSLA",
+        "start_date": "2022-07-20 21:03:22+00:00",
+        "end_date": "2022-07-20 21:16:26+00:00",
+        "tweets_count": 10,
+        "score": 0.06378467944221243
+      },
+      {
+        "stock": "TSLA",
+        "start_date": "2022-07-20 20:41:26+00:00",
+        "end_date": "2022-07-20 20:54:01+00:00",
+        "tweets_count": 10,
+        "score": 0.05911386169478647
+      },
+      {
+        "stock": "TSLA",
+        "start_date": "2021-11-19 22:48:06+00:00",
+        "end_date": "2021-11-20 00:46:52+00:00",
+        "tweets_count": 10,
+        "score": 0.057723288463838666
+      },
+      {
+        "stock": "TSLA",
+        "start_date": "2021-12-04 19:25:01+00:00",
+        "end_date": "2021-12-04 21:45:12+00:00",
+        "tweets_count": 10,
+        "score": 0.055772135579417084
+      },
+      {
+        "stock": "TSLA",
+        "start_date": "2021-11-22 10:36:15+00:00",
+        "end_date": "2021-11-22 12:22:16+00:00",
+        "tweets_count": 10,
+        "score": 0.050685010997732816
+      },
+      {
+        "stock": "TSLA",
+        "start_date": "2021-12-01 11:58:27+00:00",
+        "end_date": "2021-12-01 14:54:54+00:00",
+        "tweets_count": 10,
+        "score": 0.05024006334412644
+      }
+    ],
+    "answer": "Main themes and concerns in the tweets:\n\n* **Journalists and Media**: \n  * Journalists don't determine the positive or negative slant of a story based on ad spending. (Source 1)\n  * Good PR is more proactive than reactive, setting the agenda rather than just responding to existing content. (Source 1)\n  * Journalists can be approached proactively to share positive views about a company like Tesla. (Source 1)\n  * Some users disagree with how journalists operate and believe that Tesla doesn't make enough effort to get positive press. (Source 1)\n\n* **Tesla's Financials and Bitcoin Sale**:\n  * Interest rates may not have a significant impact on Tesla's implied interest on cash, which rounds up to 1 bps. (Source 2)\n  * Tesla's cash flow was affected by the lockdown in China and the low production in its factories. (Source 2)\n  * The sale of 75% of Tesla's Bitcoin holdings made the company cash flow positive. (Source 2)\n  * Some users disagree with the interpretation of Tesla's financials and the Bitcoin sale, arguing that it had a negative impact on the company's cash position. (Source 2 and Source 3)\n\n* **Tesla's Stock Performance and Market Sentiment**:\n  * The revenue growth story of Tesla continues, despite limited production and shutdowns. (Source 2)\n  * Tesla's stock price may be affected by Elon Musk's tweets, which can influence the market. (Source 5)\n  * Some users are optimistic about Tesla's long-term trajectory, while others are concerned about the company's valuation and market capitalization. (Source 4 and Source 5)\n  * The stock market is unpredictable, and users may experience significant gains or losses in their accounts. (Source 5)\n\n* **Comparison with Other Companies**:\n  * Tesla is compared unfavorably to other companies, such as General Motors, in terms of its market capitalization and growth prospects. (Source 3 and Source 4)\n  * Tesla is also compared to other electric vehicle companies, such as Lucid Motors and Rivian Automotive. (Source 4)\n\n* **Company Culture and Leadership**:\n  * Tesla's company culture is praised by its shareholders and community members, who are described as attractive, smart, and fun. (Source 4)\n  * Elon Musk is praised for his leadership and vision, with some"
+  }
+]
